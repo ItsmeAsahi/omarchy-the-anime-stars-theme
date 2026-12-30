@@ -2,7 +2,12 @@
 
 A dark midnight-purple theme for [Omarchy OS](https://omarchy.org), crafted for anime fans who love a crisp amethyst aesthetic. Designed around a 4K shonen crossover centerpiece featuring **Asta** (*Black Clover*), **Tanjiro Kamado** (*Demon Slayer*), **Monkey D. Luffy** (*One Piece*), **Naruto Uzumaki** (*Naruto*), **Izuku Midoriya / Deku** (*My Hero Academia*), and **Kaiju No. 8**, paired with matching 4K purple anime wallpapers.
 
-![The Anime Stars Preview](preview.png)
+![The Anime Stars Preview](preview-images/wallpaper1.png)
+![The Anime Stars Preview](preview-images/wallpaper2.png)
+![The Anime Stars Preview](preview-images/preview-1.png)
+![The Anime Stars Preview](preview-images/preview-2.png)
+
+
 
 ## Installation
 
